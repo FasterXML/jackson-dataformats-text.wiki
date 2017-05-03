@@ -4,7 +4,7 @@ Welcome to the jackson-dataformats-text wiki!
 
 ### CSV
 
-* [CsvSchema]
+* [CSV Schema](CsvSchema)
 
 
 
