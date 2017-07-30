@@ -8,14 +8,14 @@ All modules are licensed under [Apache License, Version 2.0](https://www.apache.
 
 * [CSV Schema](CsvSchema)
 * Javadocs
-    * [2.9](http://FasterXML.github.com/jackson-dataformats-text/javadoc/csv/2.9/
+    * [2.9](http://FasterXML.github.com/jackson-dataformats-text/javadoc/csv/2.9/)
 
 ### Properties
 
 * Javadocs
-    * [2.9](http://FasterXML.github.com/jackson-dataformats-text/javadoc/properties/2.9/
+    * [2.9](http://FasterXML.github.com/jackson-dataformats-text/javadoc/properties/2.9/)
 
 ### YAML
 
 * Javadocs
-    * [2.9](http://FasterXML.github.com/jackson-dataformats-text/javadoc/yaml/2.9/
+    * [2.9](http://FasterXML.github.com/jackson-dataformats-text/javadoc/yaml/2.9/)
