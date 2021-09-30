@@ -26,7 +26,7 @@ All modules are licensed under [Apache License, Version 2.0](https://www.apache.
 ### TOML (2.13+)
 
 * Javadocs
-    * [2.13](http://FasterXML.github.io/jackson-dataformats-text/javadoc/yaml/2.132/)
+    * [2.13](http://FasterXML.github.io/jackson-dataformats-text/javadoc/toml/2.13/)
 
 ### YAML
 
