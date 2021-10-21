@@ -6,30 +6,32 @@ All modules are licensed under [Apache License, Version 2.0](https://www.apache.
 
 ### CSV
 
-* [CSV Schema](CsvSchema)
-* Javadocs
-    * [2.13](http://FasterXML.github.io/jackson-dataformats-text/javadoc/csv/2.13/)
-    * [2.12](http://FasterXML.github.io/jackson-dataformats-text/javadoc/csv/2.12/) | [2.11](http://FasterXML.github.io/jackson-dataformats-text/javadoc/csv/2.11/) | [2.10](http://FasterXML.github.io/jackson-dataformats-text/javadoc/csv/2.10/) | [2.9](http://FasterXML.github.io/jackson-dataformats-text/javadoc/csv/2.9/)
+* How-To's:
+    * [Reading CSV with Jackson](https://cowtowncoder.medium.com/reading-csv-with-jackson-c4e74a15ddc1) (April 2021)
+    * [Writing CSV with Jackson](https://cowtowncoder.medium.com/writing-csv-with-jackson-204fdb3c9dac) (October 2021)
+* Code documentation
+    * Javadocs
+        * [2.13](http://FasterXML.github.io/jackson-dataformats-text/javadoc/csv/2.13/)
+        * [2.12](http://FasterXML.github.io/jackson-dataformats-text/javadoc/csv/2.12/) | [2.11](http://FasterXML.github.io/jackson-dataformats-text/javadoc/csv/2.11/) | [2.10](http://FasterXML.github.io/jackson-dataformats-text/javadoc/csv/2.10/) | [2.9](http://FasterXML.github.io/jackson-dataformats-text/javadoc/csv/2.9/)
+    * Specific classes
+        * [CSV Schema](CsvSchema)
 
 ### Properties
 
-* Javadocs
-    * [2.13](http://FasterXML.github.io/jackson-dataformats-text/javadoc/properties/2.13/)
-    * [2.12](http://FasterXML.github.io/jackson-dataformats-text/javadoc/properties/2.12/)
-    * [2.11](http://FasterXML.github.io/jackson-dataformats-text/javadoc/properties/2.11/)
-    * [2.10](http://FasterXML.github.io/jackson-dataformats-text/javadoc/properties/2.10/)
-    * [2.9](http://FasterXML.github.iojackson-dataformats-text/javadoc/properties/2.9/)
+* Code documentation
+    * Javadocs
+        * [2.13](http://FasterXML.github.io/jackson-dataformats-text/javadoc/properties/2.13/)
+        * [2.12](http://FasterXML.github.io/jackson-dataformats-text/javadoc/properties/2.12/) | [2.11](http://FasterXML.github.io/jackson-dataformats-text/javadoc/properties/2.11/) | [2.10](http://FasterXML.github.io/jackson-dataformats-text/javadoc/properties/2.10/) | [2.9](http://FasterXML.github.iojackson-dataformats-text/javadoc/properties/2.9/)
 
 ### TOML (2.13+)
 
-* Javadocs
-    * [2.13](http://FasterXML.github.io/jackson-dataformats-text/javadoc/toml/2.13/)
+* Code documentation
+    * Javadocs
+        * [2.13](http://FasterXML.github.io/jackson-dataformats-text/javadoc/toml/2.13/)
 
 ### YAML
 
-* Javadocs
-    * [2.13](http://FasterXML.github.io/jackson-dataformats-text/javadoc/yaml/2.13/)
-    * [2.12](http://FasterXML.github.io/jackson-dataformats-text/javadoc/yaml/2.12/)
-    * [2.11](http://FasterXML.github.io/jackson-dataformats-text/javadoc/yaml/2.11/)
-    * [2.10](http://FasterXML.github.io/jackson-dataformats-text/javadoc/yaml/2.10/)
-    * [2.9](http://FasterXML.github.io/jackson-dataformats-text/javadoc/yaml/2.9/)
+* Code documentation
+    * Javadocs
+        * [2.13](http://FasterXML.github.io/jackson-dataformats-text/javadoc/yaml/2.13/)
+        * [2.12](http://FasterXML.github.io/jackson-dataformats-text/javadoc/yaml/2.12/) | [2.11](http://FasterXML.github.io/jackson-dataformats-text/javadoc/yaml/2.11/) | [2.10](http://FasterXML.github.io/jackson-dataformats-text/javadoc/yaml/2.10/) | [2.9](http://FasterXML.github.io/jackson-dataformats-text/javadoc/yaml/2.9/)
