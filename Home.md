@@ -21,21 +21,21 @@ All modules are licensed under [Apache License, Version 2.0](https://www.apache.
 
 * Code documentation
     * Javadocs
-        * [2.14](http://FasterXML.github.io/jackson-dataformats-text/javadoc/properties/2.14/)
-        * [2.13](http://FasterXML.github.io/jackson-dataformats-text/javadoc/properties/2.13/)
-        * [2.12](http://FasterXML.github.io/jackson-dataformats-text/javadoc/properties/2.12/) | [2.11](http://FasterXML.github.io/jackson-dataformats-text/javadoc/properties/2.11/) | [2.10](http://FasterXML.github.io/jackson-dataformats-text/javadoc/properties/2.10/) | [2.9](http://FasterXML.github.iojackson-dataformats-text/javadoc/properties/2.9/)
+        * [2.14](https://www.javadoc.io/doc/com.fasterxml.jackson.dataformat/jackson-dataformat-properties/2.14.0/index.html)
+        * [2.13](https://www.javadoc.io/doc/com.fasterxml.jackson.dataformat/jackson-dataformat-properties/2.13.0/index.html)
+        * [2.12](https://www.javadoc.io/doc/com.fasterxml.jackson.dataformat/jackson-dataformat-properties/2.12.0/index.html) | [2.11](https://www.javadoc.io/doc/com.fasterxml.jackson.dataformat/jackson-dataformat-properties/2.11.0/index.html) | [2.10](https://www.javadoc.io/doc/com.fasterxml.jackson.dataformat/jackson-dataformat-properties/2.10.0/index.html) | [2.9](https://www.javadoc.io/doc/com.fasterxml.jackson.dataformat/jackson-dataformat-properties/2.9.0/index.html)
 
 ### TOML (2.13+)
 
 * Code documentation
     * Javadocs
-        * [2.143](http://FasterXML.github.io/jackson-dataformats-text/javadoc/toml/2.14/)
-        * [2.13](http://FasterXML.github.io/jackson-dataformats-text/javadoc/toml/2.13/)
+        * [2.14](https://www.javadoc.io/doc/com.fasterxml.jackson.dataformat/jackson-dataformat-toml/2.14.0/index.html)
+        * [2.13](https://www.javadoc.io/doc/com.fasterxml.jackson.dataformat/jackson-dataformat-toml/2.13.0/index.html)
 
 ### YAML
 
 * Code documentation
     * Javadocs
-        * [2.14](http://FasterXML.github.io/jackson-dataformats-text/javadoc/yaml/2.14/)
-        * [2.13](http://FasterXML.github.io/jackson-dataformats-text/javadoc/yaml/2.13/)
-        * [2.12](http://FasterXML.github.io/jackson-dataformats-text/javadoc/yaml/2.12/) | [2.11](http://FasterXML.github.io/jackson-dataformats-text/javadoc/yaml/2.11/) | [2.10](http://FasterXML.github.io/jackson-dataformats-text/javadoc/yaml/2.10/) | [2.9](http://FasterXML.github.io/jackson-dataformats-text/javadoc/yaml/2.9/)
+        * [2.14](https://www.javadoc.io/doc/com.fasterxml.jackson.dataformat/jackson-dataformat-yaml/2.14.0/index.html)
+        * [2.13](https://www.javadoc.io/doc/com.fasterxml.jackson.dataformat/jackson-dataformat-yaml/2.13.0/index.html)
+        * [2.12](https://www.javadoc.io/doc/com.fasterxml.jackson.dataformat/jackson-dataformat-yaml/2.12.0/index.html) | [2.11](https://www.javadoc.io/doc/com.fasterxml.jackson.dataformat/jackson-dataformat-yaml/2.11.0/index.html) | [2.10](https://www.javadoc.io/doc/com.fasterxml.jackson.dataformat/jackson-dataformat-yaml/2.10.0/index.html) | [2.9](https://www.javadoc.io/doc/com.fasterxml.jackson.dataformat/jackson-dataformat-yaml/2.9.0/index.html)
