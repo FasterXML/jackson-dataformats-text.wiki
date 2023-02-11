@@ -11,9 +11,9 @@ All modules are licensed under [Apache License, Version 2.0](https://www.apache.
     * [Writing CSV with Jackson](https://cowtowncoder.medium.com/writing-csv-with-jackson-204fdb3c9dac) (October 2021)
 * Code documentation
     * Javadocs
-        * [2.14](http://FasterXML.github.io/jackson-dataformats-text/javadoc/csv/2.14/)
-        * [2.13](http://FasterXML.github.io/jackson-dataformats-text/javadoc/csv/2.13/)
-        * [2.12](http://FasterXML.github.io/jackson-dataformats-text/javadoc/csv/2.12/) | [2.11](http://FasterXML.github.io/jackson-dataformats-text/javadoc/csv/2.11/) | [2.10](http://FasterXML.github.io/jackson-dataformats-text/javadoc/csv/2.10/) | [2.9](http://FasterXML.github.io/jackson-dataformats-text/javadoc/csv/2.9/)
+        * [2.14](https://www.javadoc.io/doc/com.fasterxml.jackson.dataformat/jackson-dataformat-csv/2.14.0/index.html)
+        * [2.13](https://www.javadoc.io/doc/com.fasterxml.jackson.dataformat/jackson-dataformat-csv/2.13.0/index.html)
+        * [2.12](https://www.javadoc.io/doc/com.fasterxml.jackson.dataformat/jackson-dataformat-csv/2.12.0/index.html) | [2.11](https://www.javadoc.io/doc/com.fasterxml.jackson.dataformat/jackson-dataformat-csv/2.11.0/index.html) | [2.10](https://www.javadoc.io/doc/com.fasterxml.jackson.dataformat/jackson-dataformat-csv/2.10.0/index.html) | [2.9](https://www.javadoc.io/doc/com.fasterxml.jackson.dataformat/jackson-dataformat-csv/2.9.0/index.html)
     * Specific classes
         * [CSV Schema](CsvSchema)
 
